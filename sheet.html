@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mark sheet</title>
+    <link rel="stylesheet" href="sheet.css">
+</head>
+<body>
+<center>
+    <h1><u>Onlin Marksheet Generator</u></h1>
+<div id="div">
+    <label for="" class="labels">Maths : </label>
+    <input type="number" id="sub1" max="100" min="0" class="input">
+    <br><br>
+    <label for="" class="labels">Urdu : </label>
+    <input type="number" id="sub2" max="100" min="0" class="input">
+    <br><br>
+    <label for="" class="labels">English : </label>
+    <input type="number" id="sub3" max="100" min="0" class="input">
+    <br><br>
+    <label for="" class="labels">Physics : </label>
+    <input type="number" id="sub4" max="100" min="0" class="input">
+    <br><br>
+    <label for="" class="labels">Chemistry : </label>
+    <input type="number" id="sub5" max="100" min="0" class="input">
+    <br><br>
+    <button onclick="calculate()">Calculate Result</button>
+     <br><br>
+    <div class="label">
+        Total Marks: <span id="totalMarks"></span><br>
+        Percentage: <span id="percentage"></span><br>
+        Grade: <span id="grade"></span>
+    </div>
+</div>
+</center>
+
+<script src="sheet.js"></script>
+</body>
+</html>
